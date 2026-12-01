@@ -3,7 +3,7 @@ from fastapi.responses import JSONResponse
 from fastapi.encoders import jsonable_encoder
 from fastapi.responses import FileResponse
 
-app = FastAPI()
+app = FastAPI(version="1.1.0")
 
 @app.get("/") #http://127.0.0.1:8000
 def root():
